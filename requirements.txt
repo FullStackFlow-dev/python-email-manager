@@ -1,0 +1,5 @@
+# Le module principal ne dépend que de la bibliothèque standard (smtplib, os, logging, re).
+# Ces dépendances servent uniquement au développement et aux tests.
+
+pytest>=7.4
+python-dotenv>=1.0

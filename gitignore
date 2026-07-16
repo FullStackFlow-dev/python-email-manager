@@ -1,0 +1,16 @@
+# Environnement
+.env
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Tests / couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
